@@ -19,6 +19,7 @@ const App = () => {
     .then((data) => {
       console.log(data);
       setWeather(data);
+      setCity("");
     });
 };
   return (
